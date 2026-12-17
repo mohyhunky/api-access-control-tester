@@ -9,3 +9,7 @@ Tested against a local OWASP Juice Shop instance.
     python3 api_access_control_tester.py
 
 Use only on applications you own or are authorized to test.
+
+## Sample report
+
+![BOLA test report](report.png)
